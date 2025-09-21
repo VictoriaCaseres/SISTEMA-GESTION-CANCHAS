@@ -1,0 +1,2079 @@
+# depslib dependency file v1.0
+1750600590 source:c:\users\sabri\desktop\testproyecto\canchas\main.cpp
+	<iostream>
+	<cstdlib>
+	"MenuCanchas.h"
+	"ArchivoCanchas.h"
+	"MenuPaletas.h"
+
+1750592993 c:\users\sabri\desktop\testproyecto\canchas\archivocanchas.h
+	"Canchas.h"
+	<iostream>
+	<cstring>
+
+1750588299 c:\users\sabri\desktop\testproyecto\canchas\canchas.h
+	<iostream>
+	<cstdlib>
+	<iostream>
+
+1750587645 c:\users\sabri\desktop\testproyecto\canchas\menucanchas.h
+
+1750587645 source:c:\users\sabri\desktop\testproyecto\canchas\menucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"MenuCanchas.h"
+
+1750587645 c:\users\sabri\desktop\testproyecto\canchas\funcionesmenucanchas.h
+
+1750587645 source:c:\users\sabri\desktop\testproyecto\canchas\funcionesmenucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"ArchivoCanchas.h"
+
+1750589326 source:c:\users\sabri\desktop\testproyecto\canchas\canchas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"Canchas.h"
+
+1750604147 source:c:\users\sabri\desktop\testproyecto\canchas\archivocanchas.cpp
+	"ArchivoCanchas.h"
+
+1750602625 source:c:\users\sabri\desktop\testproyecto\canchas\funcionesmenupaletas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+	"ArchivoPaletas.h"
+
+1750600068 source:c:\users\sabri\desktop\testproyecto\canchas\menupaletas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+
+1750599215 source:c:\users\sabri\desktop\testproyecto\canchas\paletas.cpp
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1750599221 c:\users\sabri\desktop\testproyecto\canchas\paletas.h
+	<iostream>
+	<cstring>
+
+1750603718 source:c:\users\sabri\desktop\testproyecto\canchas\archivopaletas.cpp
+	"ArchivoPaletas.h"
+
+1750602990 c:\users\sabri\desktop\testproyecto\canchas\archivopaletas.h
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1750600166 c:\users\sabri\desktop\testproyecto\canchas\funcionesmenupaletas.h
+
+1750600616 c:\users\sabri\desktop\testproyecto\canchas\menupaletas.h
+
+1750605206 source:c:\users\sabri\desktop\testproyecto\canchas\pelotas.cpp
+	<iostream>
+	<cstdlib>
+	"Pelotas.h"
+
+1750605683 c:\users\sabri\desktop\testproyecto\canchas\pelotas.h
+	<iostream>
+	<cstring>
+
+1750606631 source:c:\users\sabri\desktop\testproyecto\canchas\archivopelotas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"ArchivoPelotas.h"
+
+1750606087 c:\users\sabri\desktop\testproyecto\canchas\archivopelotas.h
+	"Pelotas.h"
+	<iostream>
+	<cstring>
+
+1750607233 source:c:\users\sabri\desktop\testproyecto\canchas\funcionesmenupelotas.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuPelotas.h"
+	"ArchivoPelotas.h"
+
+1750606617 c:\users\sabri\desktop\testproyecto\canchas\funcionesmenupelotas.h
+
+1750706388 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivocanchas.cpp
+	"ArchivoCanchas.h"
+
+1750703609 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivocanchas.h
+	"Canchas.h"
+	<iostream>
+	<cstring>
+
+1750627234 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\canchas.h
+	<iostream>
+	<cstdlib>
+	<iostream>
+
+1750690313 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivopaletas.cpp
+	"ArchivoPaletas.h"
+
+1750627234 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivopaletas.h
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1750688427 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\paletas.h
+	<iostream>
+	<cstring>
+
+1750627234 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivopelotas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"ArchivoPelotas.h"
+
+1750627234 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivopelotas.h
+	"Pelotas.h"
+	<iostream>
+	<cstring>
+
+1750627234 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\pelotas.h
+	<iostream>
+	<cstring>
+
+1750692086 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\canchas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"Canchas.h"
+
+1750692256 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1750672245 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\fecha.h
+	<string>
+
+1750703624 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"ArchivoCanchas.h"
+
+1750703677 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenucanchas.h
+
+1750690083 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenupaletas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+	"ArchivoPaletas.h"
+
+1750627234 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenupaletas.h
+
+1750627234 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenupelotas.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuPelotas.h"
+	"ArchivoPelotas.h"
+
+1750630380 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenupelotas.h
+
+1750704328 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\main.cpp
+	<iostream>
+	<cstdlib>
+	"MenuCanchas.h"
+	"MenuAlquilerPaleta.h"
+	"ArchivoCanchas.h"
+	"MenuPaletas.h"
+	"MenuPelotas.h"
+	"MenuClientes.h"
+	"MenuAlquilerCancha.h"
+
+1750703724 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menucanchas.h
+
+1750627234 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menupaletas.h
+
+1750703255 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"MenuCanchas.h"
+
+1750690341 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menupaletas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+
+1750691251 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\paletas.cpp
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1750692235 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\pelotas.cpp
+	<iostream>
+	<cstdlib>
+	"Pelotas.h"
+
+1750692030 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\alquierpaletas.cpp
+	"AlquilerPaletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1750675518 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\alquilerpaletas.h
+	"Paletas.h"
+	"Fecha.h"
+
+1750630574 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menupelotas.cpp
+	<iostream>
+	"FuncionesMenuPelotas.h"
+
+1750630358 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menupelotas.h
+
+1750674174 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menualquilerpaleta.h
+
+1750674603 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPaleta.h"
+	"ArchivoAlquilerPaleta.h"
+	"ArchivoPaletas.h"
+
+1750673884 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.h
+
+1750674687 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivoalquilerpaleta.h
+	"AlquilerPaletas.h"
+
+1750674694 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menualquilerpaleta.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPaleta.h"
+
+1750674778 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivoalquilerpaleta.cpp
+	"ArchivoPaletas.h"
+	"ArchivoAlquilerPaleta.h"
+	<cstdio>
+	<iostream>
+
+1750705418 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivocliente.cpp
+	<iostream>
+	<locale.h>
+	"ArchivoCliente.h"
+	<cstdio>
+
+1750693359 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivocliente.h
+	<string>
+	"Cliente.h"
+
+1750705427 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\cliente.h
+	<string>
+
+1750705531 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\cliente.cpp
+	"Cliente.h"
+	<iostream>
+	<cstring>
+	<limits>
+
+1750698589 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menuclientes.h
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1750705599 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menuclientes.cpp
+	<iostream>
+	<locale.h>
+	<limits>
+	<cstring>
+	"MenuClientes.h"
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1750700535 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\alquilercancha.cpp
+	"AlquilerCancha.h"
+	"ArchivoCanchas.h"
+	<iostream>
+	<cstring>
+
+1750701906 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\alquilercancha.h
+	"Fecha.h"
+	"Canchas.h"
+
+1750706203 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.cpp
+	<iostream>
+	"ArchivoAlquilerCancha.h"
+	"FuncionesMenuAlquilerCancha.h"
+	"ArchivoCanchas.h"
+	<iostream>
+
+1750702819 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivoalquilercancha.h
+	"AlquilerCancha.h"
+
+1750706131 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menualquiercancha.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerCancha.h"
+
+1750706172 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.h
+
+1750702947 source:c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\archivoalquilercancha.cpp
+	"ArchivoAlquilerCancha.h"
+	<fstream>
+	<iostream>
+	<cstdlib>
+	<cstring>
+
+1750704294 c:\users\elias gonzalez\downloads\testproyecto\testproyecto\canchas\menualquilercancha.h
+
+1751308320 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\alquierpaletas.cpp
+	"AlquilerPaletas.h"
+	"ArchivoPaletas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\alquilerpaletas.h
+	"Paletas.h"
+	"Fecha.h"
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\paletas.h
+	<iostream>
+	<cstring>
+
+1751289422 c:\users\victo\downloads\testproyecto\testproyecto\canchas\fecha.h
+	<string>
+
+1751294714 c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivopaletas.h
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1751308433 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\alquilercancha.cpp
+	"AlquilerCancha.h"
+	"ArchivoCanchas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\alquilercancha.h
+	"Fecha.h"
+	"Canchas.h"
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\canchas.h
+	<iostream>
+	<cstdlib>
+	<iostream>
+
+1751315293 c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivocanchas.h
+	"Canchas.h"
+	<iostream>
+	<cstring>
+
+1751316333 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivoalquilercancha.cpp
+	"ArchivoAlquilerCancha.h"
+	<fstream>
+	<iostream>
+	<cstdlib>
+	<cstring>
+
+1751316694 c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivoalquilercancha.h
+	"AlquilerCancha.h"
+
+1751308905 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivoalquilerpaleta.cpp
+	"ArchivoPaletas.h"
+	"ArchivoAlquilerPaleta.h"
+	<cstdio>
+	<iostream>
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivoalquilerpaleta.h
+	"AlquilerPaletas.h"
+
+1751315337 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivocanchas.cpp
+	"ArchivoCanchas.h"
+
+1751309100 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivocliente.cpp
+	<iostream>
+	<locale.h>
+	"ArchivoCliente.h"
+	<cstdio>
+
+1751295990 c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivocliente.h
+	<string>
+	"Cliente.h"
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\cliente.h
+	<string>
+
+1751309198 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivopaletas.cpp
+	"ArchivoPaletas.h"
+
+1751309257 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivopelotas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"ArchivoPelotas.h"
+
+1751296742 c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivopelotas.h
+	"Pelotas.h"
+	<iostream>
+	<cstring>
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\pelotas.h
+	<iostream>
+	<cstring>
+
+1751309305 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\canchas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"Canchas.h"
+
+1751314581 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\cliente.cpp
+	"Cliente.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+	<limits>
+
+1751289466 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\fecha.cpp
+	<iostream>
+	"Fecha.h"
+	<limits>
+
+1751316363 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.cpp
+	<iostream>
+	"ArchivoAlquilerCancha.h"
+	"FuncionesMenuAlquilerCancha.h"
+	"ArchivoCanchas.h"
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.h
+
+1751309542 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPaleta.h"
+	"ArchivoAlquilerPaleta.h"
+	"ArchivoPaletas.h"
+
+1751294511 c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.h
+
+1751309618 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"ArchivoCanchas.h"
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenucanchas.h
+
+1751309754 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenupaletas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+	"ArchivoPaletas.h"
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenupaletas.h
+
+1751309818 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenupelotas.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuPelotas.h"
+	"ArchivoPelotas.h"
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenupelotas.h
+
+1751295865 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\main.cpp
+	<iostream>
+	<cstdlib>
+	"MenuCanchas.h"
+	"MenuAlquilerPaleta.h"
+	"ArchivoCanchas.h"
+	"MenuPaletas.h"
+	"MenuPelotas.h"
+	"MenuClientes.h"
+	"MenuAlquilerCancha.h"
+	"MenuAlquilerPelota.h"
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\menucanchas.h
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\menualquilerpaleta.h
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\menupaletas.h
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\menupelotas.h
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\menuclientes.h
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\menualquilercancha.h
+
+1751315814 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\menualquiercancha.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerCancha.h"
+
+1751294818 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\menualquilerpaleta.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPaleta.h"
+
+1751311786 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\menucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"MenuCanchas.h"
+
+1751314266 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\menuclientes.cpp
+	<iostream>
+	<locale.h>
+	<limits>
+	<cstring>
+	"MenuClientes.h"
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751311796 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\menupaletas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+
+1751286330 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\menupelotas.cpp
+	<iostream>
+	"FuncionesMenuPelotas.h"
+
+1751312936 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\paletas.cpp
+	"Paletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751313258 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\pelotas.cpp
+	<iostream>
+	<cstdlib>
+	"Pelotas.h"
+	"ArchivoPelotas.h"
+
+1750692030 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\alquierpaletas.cpp
+	"AlquilerPaletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1750675518 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\alquilerpaletas.h
+	"Paletas.h"
+	"Fecha.h"
+
+1750688427 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\paletas.h
+	<iostream>
+	<cstring>
+
+1750710523 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\fecha.h
+	<string>
+
+1750764358 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivopaletas.h
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1750711278 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\alquilercancha.cpp
+	"AlquilerCancha.h"
+	"ArchivoCanchas.h"
+	<iostream>
+	<cstring>
+
+1750701906 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\alquilercancha.h
+	"Fecha.h"
+	"Canchas.h"
+
+1750706813 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\canchas.h
+	<iostream>
+	<cstdlib>
+	<iostream>
+
+1750703609 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivocanchas.h
+	"Canchas.h"
+	<iostream>
+	<cstring>
+
+1750702947 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivoalquilercancha.cpp
+	"ArchivoAlquilerCancha.h"
+	<fstream>
+	<iostream>
+	<cstdlib>
+	<cstring>
+
+1750702819 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivoalquilercancha.h
+	"AlquilerCancha.h"
+
+1750674778 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivoalquilerpaleta.cpp
+	"ArchivoPaletas.h"
+	"ArchivoAlquilerPaleta.h"
+	<cstdio>
+	<iostream>
+
+1750674687 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivoalquilerpaleta.h
+	"AlquilerPaletas.h"
+
+1750706388 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivocanchas.cpp
+	"ArchivoCanchas.h"
+
+1750705418 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivocliente.cpp
+	<iostream>
+	<locale.h>
+	"ArchivoCliente.h"
+	<cstdio>
+
+1750693359 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivocliente.h
+	<string>
+	"Cliente.h"
+
+1750705427 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\cliente.h
+	<string>
+
+1750764359 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivopaletas.cpp
+	"ArchivoPaletas.h"
+
+1750627234 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivopelotas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"ArchivoPelotas.h"
+
+1750627234 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\archivopelotas.h
+	"Pelotas.h"
+	<iostream>
+	<cstring>
+
+1750627234 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\pelotas.h
+	<iostream>
+	<cstring>
+
+1750692086 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\canchas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"Canchas.h"
+
+1750705531 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\cliente.cpp
+	"Cliente.h"
+	<iostream>
+	<cstring>
+	<limits>
+
+1750706203 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.cpp
+	<iostream>
+	"ArchivoAlquilerCancha.h"
+	"FuncionesMenuAlquilerCancha.h"
+	"ArchivoCanchas.h"
+	<iostream>
+
+1750706172 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.h
+
+1750674603 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPaleta.h"
+	"ArchivoAlquilerPaleta.h"
+	"ArchivoPaletas.h"
+
+1750673884 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.h
+
+1750706478 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"ArchivoCanchas.h"
+
+1750703677 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenucanchas.h
+
+1750764358 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenupaletas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+	"ArchivoPaletas.h"
+
+1750627234 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenupaletas.h
+
+1750627234 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenupelotas.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuPelotas.h"
+	"ArchivoPelotas.h"
+
+1750630380 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\funcionesmenupelotas.h
+
+1750763628 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\main.cpp
+	<iostream>
+	<cstdlib>
+	"MenuCanchas.h"
+	"MenuAlquilerPaleta.h"
+	"ArchivoCanchas.h"
+	"MenuPaletas.h"
+	"MenuPelotas.h"
+	"MenuClientes.h"
+	"MenuAlquilerCancha.h"
+
+1750703724 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menucanchas.h
+
+1750674174 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menualquilerpaleta.h
+
+1750627234 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menupaletas.h
+
+1750630358 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menupelotas.h
+
+1750698589 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menuclientes.h
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1750704294 c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menualquilercancha.h
+
+1750706131 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menualquiercancha.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerCancha.h"
+
+1750674694 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menualquilerpaleta.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPaleta.h"
+
+1750703255 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"MenuCanchas.h"
+
+1750705599 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menuclientes.cpp
+	<iostream>
+	<locale.h>
+	<limits>
+	<cstring>
+	"MenuClientes.h"
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1750690341 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menupaletas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+
+1750763790 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\menupelotas.cpp
+	<iostream>
+	"FuncionesMenuPelotas.h"
+
+1750691251 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\paletas.cpp
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1750692235 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\pelotas.cpp
+	<iostream>
+	<cstdlib>
+	"Pelotas.h"
+
+1750711486 source:c:\users\profesor\downloads\testproyecto\testproyecto\canchas\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1751132838 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\alquierpaletas.cpp
+	"AlquilerPaletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751132838 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\alquilerpaletas.h
+	"Paletas.h"
+	"Fecha.h"
+
+1751132841 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\paletas.h
+	<iostream>
+	<cstring>
+
+1751132840 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\fecha.h
+	<string>
+
+1751132839 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivopaletas.h
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1751135098 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\alquilercancha.cpp
+	"AlquilerCancha.h"
+	"ArchivoCanchas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751132838 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\alquilercancha.h
+	"Fecha.h"
+	"Canchas.h"
+
+1751132839 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\canchas.h
+	<iostream>
+	<cstdlib>
+	<iostream>
+
+1751132839 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivocanchas.h
+	"Canchas.h"
+	<iostream>
+	<cstring>
+
+1751219350 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivoalquilercancha.cpp
+	"ArchivoAlquilerCancha.h"
+	<fstream>
+	<iostream>
+	<cstdlib>
+	<cstring>
+
+1751146923 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivoalquilercancha.h
+	"AlquilerCancha.h"
+
+1751132839 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivoalquilerpaleta.cpp
+	"ArchivoPaletas.h"
+	"ArchivoAlquilerPaleta.h"
+	<cstdio>
+	<iostream>
+
+1751132839 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivoalquilerpaleta.h
+	"AlquilerPaletas.h"
+
+1751132839 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivocanchas.cpp
+	"ArchivoCanchas.h"
+
+1751135472 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivocliente.cpp
+	<iostream>
+	<locale.h>
+	"ArchivoCliente.h"
+	<cstdio>
+
+1751135230 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivocliente.h
+	<string>
+	"Cliente.h"
+
+1751132840 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\cliente.h
+	<string>
+
+1751132839 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivopaletas.cpp
+	"ArchivoPaletas.h"
+
+1751132839 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivopelotas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"ArchivoPelotas.h"
+
+1751132839 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\archivopelotas.h
+	"Pelotas.h"
+	<iostream>
+	<cstring>
+
+1751132841 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\pelotas.h
+	<iostream>
+	<cstring>
+
+1751132839 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\canchas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"Canchas.h"
+
+1751132840 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\cliente.cpp
+	"Cliente.h"
+	<iostream>
+	<cstring>
+	<limits>
+
+1751132840 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1751146916 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.cpp
+	<iostream>
+	"ArchivoAlquilerCancha.h"
+	"FuncionesMenuAlquilerCancha.h"
+	"ArchivoCanchas.h"
+	<iostream>
+
+1751146923 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.h
+
+1751132840 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPaleta.h"
+	"ArchivoAlquilerPaleta.h"
+	"ArchivoPaletas.h"
+
+1751132840 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.h
+
+1751132840 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"ArchivoCanchas.h"
+
+1751144346 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenucanchas.h
+
+1751132840 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenupaletas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+	"ArchivoPaletas.h"
+
+1751132840 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenupaletas.h
+
+1751132840 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenupelotas.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuPelotas.h"
+	"ArchivoPelotas.h"
+
+1751132840 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\funcionesmenupelotas.h
+
+1751133071 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\main.cpp
+	<iostream>
+	<cstdlib>
+	"MenuCanchas.h"
+	"MenuAlquilerPaleta.h"
+	"ArchivoCanchas.h"
+	"MenuPaletas.h"
+	"MenuPelotas.h"
+	"MenuClientes.h"
+	"MenuAlquilerCancha.h"
+
+1751132841 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menucanchas.h
+
+1751132840 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menualquilerpaleta.h
+
+1751132841 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menupaletas.h
+
+1751132841 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menupelotas.h
+
+1751132841 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menuclientes.h
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751132840 c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menualquilercancha.h
+
+1751219110 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menualquiercancha.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerCancha.h"
+
+1751132840 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menualquilerpaleta.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPaleta.h"
+
+1751132841 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"MenuCanchas.h"
+
+1751132841 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menuclientes.cpp
+	<iostream>
+	<locale.h>
+	<limits>
+	<cstring>
+	"MenuClientes.h"
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751132841 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menupaletas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+
+1751132841 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\menupelotas.cpp
+	<iostream>
+	"FuncionesMenuPelotas.h"
+
+1751132841 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\paletas.cpp
+	"Paletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751132841 source:c:\users\sabri\downloads\testproyecto\testproyecto\testproyecto\canchas\pelotas.cpp
+	<iostream>
+	<cstdlib>
+	"Pelotas.h"
+
+1751132838 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquierpaletas.cpp
+	"AlquilerPaletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751132838 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpaletas.h
+	"Paletas.h"
+	"Fecha.h"
+
+1751132841 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\paletas.h
+	<iostream>
+	<cstring>
+
+1751132840 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\fecha.h
+	<string>
+
+1751132839 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopaletas.h
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1751135098 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilercancha.cpp
+	"AlquilerCancha.h"
+	"ArchivoCanchas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751132838 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilercancha.h
+	"Fecha.h"
+	"Canchas.h"
+
+1751132839 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\canchas.h
+	<iostream>
+	<cstdlib>
+	<iostream>
+
+1751132839 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocanchas.h
+	"Canchas.h"
+	<iostream>
+	<cstring>
+
+1751135230 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocliente.h
+	<string>
+	"Cliente.h"
+
+1751132840 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\cliente.h
+	<string>
+
+1751219350 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilercancha.cpp
+	"ArchivoAlquilerCancha.h"
+	<fstream>
+	<iostream>
+	<cstdlib>
+	<cstring>
+
+1751146923 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilercancha.h
+	"AlquilerCancha.h"
+
+1751132839 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpaleta.cpp
+	"ArchivoPaletas.h"
+	"ArchivoAlquilerPaleta.h"
+	<cstdio>
+	<iostream>
+
+1751132839 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpaleta.h
+	"AlquilerPaletas.h"
+
+1751132839 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocanchas.cpp
+	"ArchivoCanchas.h"
+
+1751135472 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocliente.cpp
+	<iostream>
+	<locale.h>
+	"ArchivoCliente.h"
+	<cstdio>
+
+1751132839 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopaletas.cpp
+	"ArchivoPaletas.h"
+
+1751132839 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopelotas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"ArchivoPelotas.h"
+
+1751132839 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopelotas.h
+	"Pelotas.h"
+	<iostream>
+	<cstring>
+
+1751228800 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\pelotas.h
+	<iostream>
+	<cstring>
+
+1751132839 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\canchas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"Canchas.h"
+
+1751132840 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\cliente.cpp
+	"Cliente.h"
+	<iostream>
+	<cstring>
+	<limits>
+
+1751132840 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1751219612 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.cpp
+	<iostream>
+	"ArchivoAlquilerCancha.h"
+	"FuncionesMenuAlquilerCancha.h"
+	"ArchivoCanchas.h"
+	<iostream>
+
+1751146923 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.h
+
+1751132840 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPaleta.h"
+	"ArchivoAlquilerPaleta.h"
+	"ArchivoPaletas.h"
+
+1751132840 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.h
+
+1751132840 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"ArchivoCanchas.h"
+
+1751144346 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenucanchas.h
+
+1751132840 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupaletas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+	"ArchivoPaletas.h"
+
+1751132840 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupaletas.h
+
+1751132840 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupelotas.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuPelotas.h"
+	"ArchivoPelotas.h"
+
+1751132840 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupelotas.h
+
+1751133071 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\main.cpp
+	<iostream>
+	<cstdlib>
+	"MenuCanchas.h"
+	"MenuAlquilerPaleta.h"
+	"ArchivoCanchas.h"
+	"MenuPaletas.h"
+	"MenuPelotas.h"
+	"MenuClientes.h"
+	"MenuAlquilerCancha.h"
+
+1751132841 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menucanchas.h
+
+1751132840 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpaleta.h
+
+1751132841 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupaletas.h
+
+1751132841 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupelotas.h
+
+1751132841 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menuclientes.h
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751132840 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilercancha.h
+
+1751219110 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquiercancha.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerCancha.h"
+
+1751132840 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpaleta.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPaleta.h"
+
+1751132841 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"MenuCanchas.h"
+
+1751132841 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menuclientes.cpp
+	<iostream>
+	<locale.h>
+	<limits>
+	<cstring>
+	"MenuClientes.h"
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751132841 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupaletas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+
+1751132841 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupelotas.cpp
+	<iostream>
+	"FuncionesMenuPelotas.h"
+
+1751132841 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\paletas.cpp
+	"Paletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751132841 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\pelotas.cpp
+	<iostream>
+	<cstdlib>
+	"Pelotas.h"
+
+1751229372 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpelota.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPelota.h"
+
+1751228694 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpelota.cpp
+	"AlquilerPelota.h"
+	"ArchivoPelotas.h"
+	<iostream>
+	<cstring>
+
+1751228592 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpelota.h
+	"Pelotas.h"
+	"Fecha.h"
+
+1751229185 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpelota.cpp
+	"ArchivoPelotas.h"
+	"ArchivoAlquilerPelota.h"
+	<cstdio>
+	<iostream>
+
+1751228914 source:c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPelota.h"
+	"ArchivoAlquilerPelota.h"
+	"ArchivoPelotas.h"
+
+1751228573 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.h
+
+1751228877 c:\users\sabri\downloads\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpelota.h
+	"AlquilerPelota.h"
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquierpaletas.cpp
+	"AlquilerPaletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpaletas.h
+	"Paletas.h"
+	"Fecha.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\paletas.h
+	<iostream>
+	<cstring>
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\fecha.h
+	<string>
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopaletas.h
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1751238373 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilercancha.cpp
+	"AlquilerCancha.h"
+	"ArchivoCanchas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilercancha.h
+	"Fecha.h"
+	"Canchas.h"
+
+1751237066 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\canchas.h
+	<iostream>
+	<cstdlib>
+	<iostream>
+
+1751242280 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocanchas.h
+	"Canchas.h"
+	<iostream>
+	<cstring>
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocliente.h
+	<string>
+	"Cliente.h"
+
+1751240547 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\cliente.h
+	<string>
+
+1751234482 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpelota.cpp
+	"AlquilerPelota.h"
+	"ArchivoPelotas.h"
+	<iostream>
+	<cstring>
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpelota.h
+	"Pelotas.h"
+	"Fecha.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\pelotas.h
+	<iostream>
+	<cstring>
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopelotas.h
+	"Pelotas.h"
+	<iostream>
+	<cstring>
+
+1751239158 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilercancha.cpp
+	"ArchivoAlquilerCancha.h"
+	<fstream>
+	<iostream>
+	<cstdlib>
+	<cstring>
+
+1751242282 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilercancha.h
+	"AlquilerCancha.h"
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpaleta.cpp
+	"ArchivoPaletas.h"
+	"ArchivoAlquilerPaleta.h"
+	<cstdio>
+	<iostream>
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpaleta.h
+	"AlquilerPaletas.h"
+
+1751235352 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpelota.cpp
+	"ArchivoPelotas.h"
+	"ArchivoAlquilerPelota.h"
+	<cstdio>
+	<iostream>
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpelota.h
+	"AlquilerPelota.h"
+
+1751241947 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocanchas.cpp
+	"ArchivoCanchas.h"
+
+1751239617 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocliente.cpp
+	<iostream>
+	<locale.h>
+	"ArchivoCliente.h"
+	<cstdio>
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopaletas.cpp
+	"ArchivoPaletas.h"
+
+1751233824 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopelotas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"ArchivoPelotas.h"
+
+1751237955 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\canchas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"Canchas.h"
+
+1751240447 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\cliente.cpp
+	"Cliente.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+	<limits>
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1751242113 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.cpp
+	<iostream>
+	"ArchivoAlquilerCancha.h"
+	"FuncionesMenuAlquilerCancha.h"
+	"ArchivoCanchas.h"
+	<iostream>
+
+1751236411 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.h
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPaleta.h"
+	"ArchivoAlquilerPaleta.h"
+	"ArchivoPaletas.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.h
+
+1751234198 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPelota.h"
+	"ArchivoAlquilerPelota.h"
+	"ArchivoPelotas.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.h
+
+1751238761 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"ArchivoCanchas.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenucanchas.h
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupaletas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+	"ArchivoPaletas.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupaletas.h
+
+1751233727 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupelotas.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuPelotas.h"
+	"ArchivoPelotas.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupelotas.h
+
+1751234147 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\main.cpp
+	<iostream>
+	<cstdlib>
+	"MenuCanchas.h"
+	"MenuAlquilerPaleta.h"
+	"ArchivoCanchas.h"
+	"MenuPaletas.h"
+	"MenuPelotas.h"
+	"MenuClientes.h"
+	"MenuAlquilerCancha.h"
+	"MenuAlquilerPelota.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menucanchas.h
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpaleta.h
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupaletas.h
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupelotas.h
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menuclientes.h
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilercancha.h
+
+1751238924 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquiercancha.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerCancha.h"
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpaleta.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPaleta.h"
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpelota.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPelota.h"
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"MenuCanchas.h"
+
+1751241390 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menuclientes.cpp
+	<iostream>
+	<locale.h>
+	<limits>
+	<cstring>
+	"MenuClientes.h"
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupaletas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupelotas.cpp
+	<iostream>
+	"FuncionesMenuPelotas.h"
+
+1751231813 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\paletas.cpp
+	"Paletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751233933 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\pelotas.cpp
+	<iostream>
+	<cstdlib>
+	"Pelotas.h"
+	"ArchivoPelotas.h"
+
+1751231813 c:\users\elias gonzalez\downloads\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpelota.h
+
+1751269163 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquierpaletas.cpp
+	"AlquilerPaletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751269163 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpaletas.h
+	"Paletas.h"
+	"Fecha.h"
+
+1751269166 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\paletas.h
+	<iostream>
+	<cstring>
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\fecha.h
+	<string>
+
+1751269164 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopaletas.h
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1751269163 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilercancha.cpp
+	"AlquilerCancha.h"
+	"ArchivoCanchas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751269163 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilercancha.h
+	"Fecha.h"
+	"Canchas.h"
+
+1751269164 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\canchas.h
+	<iostream>
+	<cstdlib>
+	<iostream>
+
+1751269164 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocanchas.h
+	"Canchas.h"
+	<iostream>
+	<cstring>
+
+1751269164 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocliente.h
+	<string>
+	"Cliente.h"
+
+1751269164 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\cliente.h
+	<string>
+
+1751269164 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpelota.cpp
+	"AlquilerPelota.h"
+	"ArchivoPelotas.h"
+	<iostream>
+	<cstring>
+
+1751269164 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpelota.h
+	"Pelotas.h"
+	"Fecha.h"
+
+1751269166 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\pelotas.h
+	<iostream>
+	<cstring>
+
+1751269164 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopelotas.h
+	"Pelotas.h"
+	<iostream>
+	<cstring>
+
+1751271931 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilercancha.cpp
+	"ArchivoAlquilerCancha.h"
+	<fstream>
+	<iostream>
+	<cstdlib>
+	<cstring>
+
+1751283298 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilercancha.h
+	"AlquilerCancha.h"
+
+1751269164 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpaleta.cpp
+	"ArchivoPaletas.h"
+	"ArchivoAlquilerPaleta.h"
+	<cstdio>
+	<iostream>
+
+1751269164 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpaleta.h
+	"AlquilerPaletas.h"
+
+1751269164 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpelota.cpp
+	"ArchivoPelotas.h"
+	"ArchivoAlquilerPelota.h"
+	<cstdio>
+	<iostream>
+
+1751269164 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpelota.h
+	"AlquilerPelota.h"
+
+1751271123 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocanchas.cpp
+	"ArchivoCanchas.h"
+
+1751269164 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocliente.cpp
+	<iostream>
+	<locale.h>
+	"ArchivoCliente.h"
+	<cstdio>
+
+1751269164 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopaletas.cpp
+	"ArchivoPaletas.h"
+
+1751269164 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopelotas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"ArchivoPelotas.h"
+
+1751281829 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\canchas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"Canchas.h"
+
+1751269164 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\cliente.cpp
+	"Cliente.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+	<limits>
+
+1751269164 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1751283143 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.cpp
+	<iostream>
+	"ArchivoAlquilerCancha.h"
+	"FuncionesMenuAlquilerCancha.h"
+	"ArchivoCanchas.h"
+	<iostream>
+
+1751282899 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.h
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPaleta.h"
+	"ArchivoAlquilerPaleta.h"
+	"ArchivoPaletas.h"
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.h
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPelota.h"
+	"ArchivoAlquilerPelota.h"
+	"ArchivoPelotas.h"
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.h
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"ArchivoCanchas.h"
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenucanchas.h
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupaletas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+	"ArchivoPaletas.h"
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupaletas.h
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupelotas.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuPelotas.h"
+	"ArchivoPelotas.h"
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupelotas.h
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\main.cpp
+	<iostream>
+	<cstdlib>
+	"MenuCanchas.h"
+	"MenuAlquilerPaleta.h"
+	"ArchivoCanchas.h"
+	"MenuPaletas.h"
+	"MenuPelotas.h"
+	"MenuClientes.h"
+	"MenuAlquilerCancha.h"
+	"MenuAlquilerPelota.h"
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menucanchas.h
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpaleta.h
+
+1751269166 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupaletas.h
+
+1751269166 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupelotas.h
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menuclientes.h
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilercancha.h
+
+1751269165 c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpelota.h
+
+1751274659 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquiercancha.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerCancha.h"
+
+1751274252 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpaleta.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPaleta.h"
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpelota.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPelota.h"
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"MenuCanchas.h"
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menuclientes.cpp
+	<iostream>
+	<locale.h>
+	<limits>
+	<cstring>
+	"MenuClientes.h"
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751269165 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupaletas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+
+1751269166 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupelotas.cpp
+	<iostream>
+	"FuncionesMenuPelotas.h"
+
+1751273806 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\paletas.cpp
+	"Paletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751280610 source:c:\users\sabri\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\pelotas.cpp
+	<iostream>
+	<cstdlib>
+	"Pelotas.h"
+	"ArchivoPelotas.h"
+
+1751308320 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquierpaletas.cpp
+	"AlquilerPaletas.h"
+	"ArchivoPaletas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpaletas.h
+	"Paletas.h"
+	"Fecha.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\paletas.h
+	<iostream>
+	<cstring>
+
+1751289422 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\fecha.h
+	<string>
+
+1751294714 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopaletas.h
+	"Paletas.h"
+	<iostream>
+	<cstring>
+
+1751308433 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilercancha.cpp
+	"AlquilerCancha.h"
+	"ArchivoCanchas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilercancha.h
+	"Fecha.h"
+	"Canchas.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\canchas.h
+	<iostream>
+	<cstdlib>
+	<iostream>
+
+1751315293 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocanchas.h
+	"Canchas.h"
+	<iostream>
+	<cstring>
+
+1751295990 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocliente.h
+	<string>
+	"Cliente.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\cliente.h
+	<string>
+
+1751308526 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpelota.cpp
+	"AlquilerPelota.h"
+	"ArchivoPelotas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\alquilerpelota.h
+	"Pelotas.h"
+	"Fecha.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\pelotas.h
+	<iostream>
+	<cstring>
+
+1751296742 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopelotas.h
+	"Pelotas.h"
+	<iostream>
+	<cstring>
+
+1751316333 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilercancha.cpp
+	"ArchivoAlquilerCancha.h"
+	<fstream>
+	<iostream>
+	<cstdlib>
+	<cstring>
+
+1751316694 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilercancha.h
+	"AlquilerCancha.h"
+
+1751308905 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpaleta.cpp
+	"ArchivoPaletas.h"
+	"ArchivoAlquilerPaleta.h"
+	<cstdio>
+	<iostream>
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpaleta.h
+	"AlquilerPaletas.h"
+
+1751308990 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpelota.cpp
+	"ArchivoPelotas.h"
+	"ArchivoAlquilerPelota.h"
+	<cstdio>
+	<iostream>
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivoalquilerpelota.h
+	"AlquilerPelota.h"
+
+1751315337 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocanchas.cpp
+	"ArchivoCanchas.h"
+
+1751309100 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivocliente.cpp
+	<iostream>
+	<locale.h>
+	"ArchivoCliente.h"
+	<cstdio>
+
+1751309198 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopaletas.cpp
+	"ArchivoPaletas.h"
+
+1751309257 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\archivopelotas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"ArchivoPelotas.h"
+
+1751309305 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\canchas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"Canchas.h"
+
+1751314581 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\cliente.cpp
+	"Cliente.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+	<limits>
+
+1751289466 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\fecha.cpp
+	<iostream>
+	"Fecha.h"
+	<limits>
+
+1751316363 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.cpp
+	<iostream>
+	"ArchivoAlquilerCancha.h"
+	"FuncionesMenuAlquilerCancha.h"
+	"ArchivoCanchas.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilercancha.h
+
+1751309542 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPaleta.h"
+	"ArchivoAlquilerPaleta.h"
+	"ArchivoPaletas.h"
+
+1751294511 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpaleta.h
+
+1751309578 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPelota.h"
+	"ArchivoAlquilerPelota.h"
+	"ArchivoPelotas.h"
+
+1751296527 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.h
+
+1751309618 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"ArchivoCanchas.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenucanchas.h
+
+1751309754 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupaletas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+	"ArchivoPaletas.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupaletas.h
+
+1751309818 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupelotas.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuPelotas.h"
+	"ArchivoPelotas.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesmenupelotas.h
+
+1751295865 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\main.cpp
+	<iostream>
+	<cstdlib>
+	"MenuCanchas.h"
+	"MenuAlquilerPaleta.h"
+	"ArchivoCanchas.h"
+	"MenuPaletas.h"
+	"MenuPelotas.h"
+	"MenuClientes.h"
+	"MenuAlquilerCancha.h"
+	"MenuAlquilerPelota.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menucanchas.h
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpaleta.h
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupaletas.h
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupelotas.h
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menuclientes.h
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilercancha.h
+
+1751286330 c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpelota.h
+
+1751315814 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquiercancha.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerCancha.h"
+
+1751294818 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpaleta.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPaleta.h"
+
+1751296323 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menualquilerpelota.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPelota.h"
+
+1751311786 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menucanchas.cpp
+	<iostream>
+	<cstring>
+	"FuncionesMenuCanchas.h"
+	"MenuCanchas.h"
+
+1751314266 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menuclientes.cpp
+	<iostream>
+	<locale.h>
+	<limits>
+	<cstring>
+	"MenuClientes.h"
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1751311796 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupaletas.cpp
+	<iostream>
+	<cstdlib>
+	<cstring>
+	"FuncionesMenuPaletas.h"
+
+1751286330 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\menupelotas.cpp
+	<iostream>
+	"FuncionesMenuPelotas.h"
+
+1751312936 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\paletas.cpp
+	"Paletas.h"
+	"ArchivoPaletas.h"
+	<iostream>
+	<cstring>
+
+1751313258 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\pelotas.cpp
+	<iostream>
+	<cstdlib>
+	"Pelotas.h"
+	"ArchivoPelotas.h"
+
+1751311427 source:c:\users\elias gonzalez\downloads\canchas mod - 29.06 (1)\canchas mod - 29.06 (1)\canchas mod - 29.06\canchas mod - 29.06\testproyecto\testproyecto\canchas\funcionesglobales.cpp
+	<iostream>
+
+1751308526 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\alquilerpelota.cpp
+	"AlquilerPelota.h"
+	"ArchivoPelotas.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\alquilerpelota.h
+	"Pelotas.h"
+	"Fecha.h"
+
+1751308990 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivoalquilerpelota.cpp
+	"ArchivoPelotas.h"
+	"ArchivoAlquilerPelota.h"
+	<cstdio>
+	<iostream>
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\archivoalquilerpelota.h
+	"AlquilerPelota.h"
+
+1751309578 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.cpp
+	<iostream>
+	"FuncionesMenuAlquilerPelota.h"
+	"ArchivoAlquilerPelota.h"
+	"ArchivoPelotas.h"
+
+1751296527 c:\users\victo\downloads\testproyecto\testproyecto\canchas\funcionesmenualquilerpelota.h
+
+1751286330 c:\users\victo\downloads\testproyecto\testproyecto\canchas\menualquilerpelota.h
+
+1751296323 source:c:\users\victo\downloads\testproyecto\testproyecto\canchas\menualquilerpelota.cpp
+	<iostream>
+	<cstdlib>
+	"FuncionesMenuAlquilerPelota.h"
+

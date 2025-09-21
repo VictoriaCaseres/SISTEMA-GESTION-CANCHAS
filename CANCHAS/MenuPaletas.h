@@ -1,0 +1,6 @@
+#ifndef MENUPALETAS_H_INCLUDED
+#define MENUPALETAS_H_INCLUDED
+
+int menuPaletas();
+
+#endif // MENUPALETAS_H_INCLUDED

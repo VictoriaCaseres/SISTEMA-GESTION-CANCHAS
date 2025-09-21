@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="CANCHAS" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/CANCHAS" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/CANCHAS" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="AlquierPaletas.cpp" />
+		<Unit filename="AlquilerCancha.cpp" />
+		<Unit filename="AlquilerCancha.h" />
+		<Unit filename="AlquilerPaletas.h" />
+		<Unit filename="AlquilerPelota.cpp" />
+		<Unit filename="AlquilerPelota.h" />
+		<Unit filename="ArchivoAlquilerCancha.cpp" />
+		<Unit filename="ArchivoAlquilerCancha.h" />
+		<Unit filename="ArchivoAlquilerPaleta.cpp" />
+		<Unit filename="ArchivoAlquilerPaleta.h" />
+		<Unit filename="ArchivoAlquilerPelota.cpp" />
+		<Unit filename="ArchivoAlquilerPelota.h" />
+		<Unit filename="ArchivoCanchas.cpp" />
+		<Unit filename="ArchivoCanchas.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="ArchivoCliente.cpp" />
+		<Unit filename="ArchivoCliente.h" />
+		<Unit filename="ArchivoPaletas.cpp" />
+		<Unit filename="ArchivoPaletas.h" />
+		<Unit filename="ArchivoPelotas.cpp" />
+		<Unit filename="ArchivoPelotas.h" />
+		<Unit filename="Canchas.cpp" />
+		<Unit filename="Canchas.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="Cliente.cpp" />
+		<Unit filename="Cliente.h" />
+		<Unit filename="Fecha.cpp" />
+		<Unit filename="Fecha.h" />
+		<Unit filename="FuncionesMenuAlquilerCancha.cpp" />
+		<Unit filename="FuncionesMenuAlquilerCancha.h" />
+		<Unit filename="FuncionesMenuAlquilerPaleta.cpp" />
+		<Unit filename="FuncionesMenuAlquilerPaleta.h" />
+		<Unit filename="FuncionesMenuAlquilerPelota.cpp" />
+		<Unit filename="FuncionesMenuAlquilerPelota.h" />
+		<Unit filename="FuncionesMenuCanchas.cpp" />
+		<Unit filename="FuncionesMenuCanchas.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="FuncionesMenuPaletas.cpp" />
+		<Unit filename="FuncionesMenuPaletas.h" />
+		<Unit filename="FuncionesMenuPelotas.cpp" />
+		<Unit filename="FuncionesMenuPelotas.h" />
+		<Unit filename="MenuAlquierCancha.cpp" />
+		<Unit filename="MenuAlquilerCancha.h" />
+		<Unit filename="MenuAlquilerPaleta.cpp" />
+		<Unit filename="MenuAlquilerPaleta.h" />
+		<Unit filename="MenuAlquilerPelota.cpp" />
+		<Unit filename="MenuAlquilerPelota.h" />
+		<Unit filename="MenuCanchas.cpp" />
+		<Unit filename="MenuCanchas.h" />
+		<Unit filename="MenuClientes.cpp" />
+		<Unit filename="MenuClientes.h" />
+		<Unit filename="MenuPaletas.cpp" />
+		<Unit filename="MenuPaletas.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="MenuPelotas.cpp" />
+		<Unit filename="MenuPelotas.h" />
+		<Unit filename="Paletas.cpp" />
+		<Unit filename="Paletas.h" />
+		<Unit filename="Pelotas.cpp" />
+		<Unit filename="Pelotas.h" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

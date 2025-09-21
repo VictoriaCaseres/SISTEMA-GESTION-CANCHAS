@@ -1,0 +1,6 @@
+#ifndef MENUCANCHAS_H_INCLUDED
+#define MENUCANCHAS_H_INCLUDED
+
+int menuCanchas();
+
+#endif // MENUCANCHAS_H_INCLUDED
